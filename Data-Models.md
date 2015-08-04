@@ -8,12 +8,12 @@ This is data models of magian.
 |magazine_volume |
 |:---------------|
 |number          |
-|comic_capter    |
+|comic_chapters  |
 
-|comic_capter    |
+|comic_chapter   |
 |:---------------|
 |number          |
-|subtitile       |
+|subtitle        |
 |total_point     |
 |votes           |
 
