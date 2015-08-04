@@ -2,12 +2,19 @@ This is data models of magian.
 
 |magazine        |
 |:---------------|
-|name            |
+|name            | 
 |magazine_volumes|
 
 |magazine_volume |
 |:---------------|
 |number          |
+|comic_chapters  |
+
+|comic           |
+|:---------------|
+|author          |
+|title           |
+|score           |
 |comic_chapters  |
 
 |comic_chapter   |
@@ -21,3 +28,8 @@ This is data models of magian.
 |:---------------|
 |point           |
 |comment         |
+
+|fav             |
+|:---------------|
+|user_id         |
+|comment_id      |
