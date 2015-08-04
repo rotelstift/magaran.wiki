@@ -24,6 +24,12 @@ This is data models of magian.
 |total_point     |
 |votes           |
 
+|user            |
+|:---------------|
+|name            |
+|profile         |
+|votes           |
+
 |vote            |
 |:---------------|
 |point           |
