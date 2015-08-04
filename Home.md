@@ -1,6 +1,23 @@
 Welcome to the magaran wiki!
 
-|magazine       |
-|:--------------|
-|name           |
-|magazine_volume|
+|magazine        |
+|:---------------|
+|name            |
+|magazine_volumes|
+
+|magazine_volume |
+|:---------------|
+|number          |
+|comic_capter    |
+
+|comic_capter    |
+|:---------------|
+|number          |
+|subtitile       |
+|total_point     |
+|votes           |
+
+|vote            |
+|:---------------|
+|point           |
+|comment         |
