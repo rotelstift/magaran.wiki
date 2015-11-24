@@ -30,6 +30,8 @@ This is data models of magian.
 
 |vote            |
 |:---------------|
+|comic_chapter_id|
+|user_id         |
 |point           |
 |comment         |
 
