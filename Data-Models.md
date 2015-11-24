@@ -7,6 +7,7 @@ This is data models of magian.
 |magazine_volume |
 |:---------------|
 |number          |
+|published       |
 |magazine_id     |
 
 |comic           |
@@ -15,18 +16,24 @@ This is data models of magian.
 |title           |
 |score           |
 
+|carriage        |
+|:---------------|
+|magazine_id     |
+|comic_id        |
+
 |comic_chapter   |
 |:---------------|
 |number          |
 |subtitle        |
 |total_point     |
 |comic_id        |
+|magazine_volume_id|
 
 |user            |
 |:---------------|
 |name            |
 |profile         |
-|votes           |
+
 
 |vote            |
 |:---------------|
@@ -38,4 +45,4 @@ This is data models of magian.
 |fav             |
 |:---------------|
 |user_id         |
-|comment_id      |
+|vote_id         |
